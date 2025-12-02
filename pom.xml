@@ -37,4 +37,26 @@
       </plugin>
     </plugins>
   </build>
+
+  <!-- Use Azure Artifacts feed for this project -->
+  <repositories>
+    <repository>
+      <id>sduwadi</id>
+      <url>https://pkgs.dev.azure.com/sduwadi/_packaging/sduwadi/maven/v1</url>
+      <releases>
+        <enabled>true</enabled>
+      </releases>
+      <snapshots>
+        <enabled>true</enabled>
+      </snapshots>
+    </repository>
+  </repositories>
+
+  <distributionManagement>
+    <repository>
+      <id>sduwadi</id>
+      <url>https://pkgs.dev.azure.com/sduwadi/_packaging/sduwadi/maven/v1</url>
+    </repository>
+  </distributionManagement>
+
 </project>
