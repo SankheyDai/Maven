@@ -1,0 +1,15 @@
+trigger:
+- main        # or your branch name
+
+pool:
+  name: Default    # this uses your local agent "Sankalpa"
+
+steps:
+- script: mvn test
+  displayName: 'Maven Test'
+
+- script: mvn package
+  displayName: 'Maven Package'
+
+- script: mvn deploy -DskipTests
+  displayName: 'Maven Deploy'
